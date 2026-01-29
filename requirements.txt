@@ -1,0 +1,2 @@
+# Install the package mapped directly to src/ and its runtime dependencies.
+-e .

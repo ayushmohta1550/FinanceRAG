@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finance-rag-local"
+version = "0.1.0"
+description = "Hybrid financial-report retrieval with PDF/Hugging Face loaders and CrossEncoder reranking"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26,<3",
+  "torch>=2.6,<3",
+  "transformers>=4.48,<5",
+  "sentence-transformers>=3.4,<6",
+  "faiss-cpu>=1.10,<2",
+  "rank-bm25>=0.2.2,<0.3",
+  "PyMuPDF>=1.24,<2",
+  "pdfplumber>=0.11,<0.12",
+  "datasets>=3,<5",
+  "tqdm>=4.66,<5",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+finance-rag = "finance_rag.cli:main"
+
+[tool.setuptools]
+packages = ["finance_rag"]
+package-dir = {"finance_rag" = "src"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

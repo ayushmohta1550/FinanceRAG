@@ -1,0 +1,104 @@
+{
+  "documents": [
+    {
+      "filename": "Adobe_2015_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2015,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy15-final.pdf",
+      "bytes": 1457725,
+      "pages": 116,
+      "sha256": "f9ddba652f19e20752d98b1b4cedcebcb1a9a6d11dd23ab2e2f00f009a164c24"
+    },
+    {
+      "filename": "Adobe_2016_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2016,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy16-final.pdf",
+      "bytes": 4171413,
+      "pages": 112,
+      "sha256": "655153cdaed14d7093e98ff75595bf850a0d2299fa851ccf5b344ebc2d5038ae"
+    },
+    {
+      "filename": "Adobe_2017_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2017,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy17-final.pdf",
+      "bytes": 4028448,
+      "pages": 107,
+      "sha256": "ace32580369138998de84a0d0e24943766aa8374a17b823fdfae980b9c1458bd"
+    },
+    {
+      "filename": "Adobe_2018_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2018,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy18-final.pdf",
+      "bytes": 4226085,
+      "pages": 112,
+      "sha256": "9544def28e9c7c2f31cffedbc5275d3a6a9bd984619d7aedaa0c7285860a2376"
+    },
+    {
+      "filename": "Adobe_2019_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2019,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy19-final.pdf",
+      "bytes": 866662,
+      "pages": 113,
+      "sha256": "28bfe9c62651ec545591e37cff51334abf4ea71f7c36d868ec21a41fd9441c3b"
+    },
+    {
+      "filename": "Adobe_2020_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2020,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy20-final.pdf",
+      "bytes": 706905,
+      "pages": 117,
+      "sha256": "60bca947de880e85c2c78290dc44dc517a91d28261840902a610284e062fe73c"
+    },
+    {
+      "filename": "Adobe_2021_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2021,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy21-final.pdf",
+      "bytes": 633302,
+      "pages": 102,
+      "sha256": "c8b1340273afaceab32d238860651bd1b3c1716639a7abf7fb6eecc47b423b16"
+    },
+    {
+      "filename": "Adobe_2022_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2022,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy22-final.pdf",
+      "bytes": 620288,
+      "pages": 99,
+      "sha256": "ce8c716abac26bfa38ae6b71d703112852c8591a4bb19f7c1177beb1dfc87ad2"
+    },
+    {
+      "filename": "Adobe_2023_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2023,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy23-final.pdf",
+      "bytes": 614391,
+      "pages": 99,
+      "sha256": "2f027b253cd782261ac2cc13d0c5bc3433761a9a90d5ecb3b8fb4e476bcdd95a"
+    },
+    {
+      "filename": "Adobe_2024_10K.pdf",
+      "company": "Adobe",
+      "fiscal_year": 2024,
+      "report_type": "10-K",
+      "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy24-final.pdf",
+      "bytes": 626509,
+      "pages": 100,
+      "sha256": "5f79cfdc8a1700d055b9c1fccf26d2fd3a121dc944d6ef828b5ea95d9f8c3f8c"
+    }
+  ]
+}
